@@ -1,2 +1,12 @@
-# Clinical-Stroke-Database-System
-A Clinical Stroke Database System built for hospital quality monitoring and patient data management. Features include structured data entry, care pathway tracking, and automated TCPI (Taiwan Clinical Performance Indicator) calculations.
+# 🏥 急性中風臨床資料庫與品質監測系統 (Clinical Stroke Database System)
+
+## 專案簡介 (Overview)
+本專案為協助醫院中風中心開發之「個案管理與醫療品質監測系統」。旨在解決臨床真實世界數據 (Real-World Data) 破碎化的痛點，透過結構化設計，整合病患的入院特徵、醫療處置、併發症與出院預後等照護歷程。
+
+🔗 **AI 應用延伸**：本系統所蒐集與清理之結構化數據，為後續機器學習預後模型的基石。請參考我的另一個專案：[急性中風精簡機器學習預後模型](這邊放你前一個專案的網址)
+
+## 核心功能 (Key Features)
+1. **🏥 臨床個案管理UI介面**：提供簡化且直覺的圖形化選單，降低第一線個管師與護理人員的資料登錄門檻。
+2. **🔄 資料同步與防呆機制**：自動檢核資料完整性，確保後續研究分析的資料品質。
+3. **📊 自動化品質指標計算**：內建台灣臨床成效指標 (TCPI) 運算邏輯，可依年度或自訂區間自動生成中風照護品質報表。
+
